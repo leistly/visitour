@@ -3,7 +3,7 @@
 
 ### Enhancing Hospitality Marketing and Spatial Visualization Through 360° Virtual Walkthroughs
 
-VisiTour is a web-based virtual tour platform developed for Quality Beach Resort as a collaborative capstone project.
+VisiTour is a web-based virtual tour platform developed for Quality Beach Resort as a collaborative capstone project. 
 
 ## Features
 
